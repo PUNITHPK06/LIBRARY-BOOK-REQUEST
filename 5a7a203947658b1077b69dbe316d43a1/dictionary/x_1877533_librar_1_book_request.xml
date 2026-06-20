@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="449ba4b947658b1077b69dbe316d43ad" label="Book Request" max_length="40" name="x_1877533_librar_1_book_request" type="collection">
+        <element label="Return Date" max_length="40" name="return_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Isuue Date" max_length="40" name="isuue_date" type="glide_date"/>
+        <element label="Author Name" max_length="100" name="author_name" type="string"/>
+        <element label="Student ID" max_length="20" name="student_id" type="string"/>
+        <element label="Book Name" max_length="100" name="book_name" type="string"/>
+        <element label="Request Date" max_length="40" name="request_date" type="glide_date"/>
+        <element choice="3" default="Requested" label="Status" mandatory="true" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Requested" sequence="0" value="requested"/>
+                <element inactive_on_update="false" label="Approved" sequence="1" value="approved"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+            </choice>
+        </element>
+        <element label="Student Name" max_length="100" name="student_name" type="string"/>
+    </element>
+</database>

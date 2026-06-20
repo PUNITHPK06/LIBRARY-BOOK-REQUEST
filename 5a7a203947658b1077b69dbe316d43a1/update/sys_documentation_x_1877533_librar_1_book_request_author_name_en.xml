@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="author_name" label="Author Name" language="en" table="x_1877533_librar_1_book_request">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>author_name</element>
+            <help/>
+            <hint/>
+            <label>Author Name</label>
+            <language>en</language>
+            <name>x_1877533_librar_1_book_request</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-18 16:39:13</sys_created_on>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_name>Author Name</sys_name>
+            <sys_package display_value="Library Book Request Management" source="x_1877533_librar_1">5a7a203947658b1077b69dbe316d43a1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Library Book Request Management">5a7a203947658b1077b69dbe316d43a1</sys_scope>
+            <sys_update_name>sys_documentation_x_1877533_librar_1_book_request_author_name_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-18 16:39:15</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
